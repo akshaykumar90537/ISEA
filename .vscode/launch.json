@@ -1,6 +1,27 @@
 {
     "configurations": [
         {
+            "type": "java",
+            "name": "AESFileEncryption",
+            "request": "launch",
+            "mainClass": "AESFileEncryption",
+            "projectName": "ISEA_72d9913f"
+        },
+        {
+            "type": "java",
+            "name": "AES256Example",
+            "request": "launch",
+            "mainClass": "AES256Example",
+            "projectName": "ISEA_72d9913f"
+        },
+        {
+            "type": "java",
+            "name": "AESExample",
+            "request": "launch",
+            "mainClass": "AESExample",
+            "projectName": "ISEA_72d9913f"
+        },
+        {
             "name": "C/C++: gcc.exe build and debug active file",
             "type": "cppdbg",
             "request": "launch",
